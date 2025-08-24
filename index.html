@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>コアラ日本語（4択クイズ・5問）</title>
+  <meta name="theme-color" content="#1c1b5e">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="koala.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar">
+    <button id="btn-settings" class="ghost">設定</button>
+    <div class="stat"><span id="progress">1/5 問</span><span id="score">正解:00</span></div>
+    <button id="btn-end" class="ghost">End</button>
+  </header>
+
+  <main>
+    <section class="card" id="promptArea">
+      <div class="title" id="prompt">loading…</div>
+      <div class="sub" id="reading"></div>
+    </section>
+
+    <section class="grid">
+      <button class="choice" id="c0"></button>
+      <button class="choice" id="c1"></button>
+      <button class="choice" id="c2"></button>
+      <button class="choice" id="c3"></button>
+    </section>
+
+    <section class="ex">
+      <div id="exJa"></div>
+      <div id="exEn" class="hint"></div>
+    </section>
+
+    <div class="bottom">
+      <button id="pass" class="ghost">- pass -</button>
+      <button id="next" class="primary hidden">次へ ▶</button>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <img src="koala.svg" alt="koala" width="20" height="20"><span>コアラ日本語</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
